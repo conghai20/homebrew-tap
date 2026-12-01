@@ -1,28 +1,28 @@
 class Haryx < Formula
   desc "Unified control center for AI coding accounts, usage and sessions"
   homepage "https://github.com/conghai20/haryx"
-  version "0.3.3"
+  version "0.3.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.3/haryx-v0.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "bcca786601e4429eddb6ec1c07fa9f45593f2697b29cee8e111298c261997071"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.4/haryx-v0.3.4-aarch64-apple-darwin.tar.gz"
+      sha256 "12d40ae750d88e6a133bc41d6c3f5c60ad092be12988e9a554fd10e4158ef19e"
     end
     on_intel do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.3/haryx-v0.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "99cbbe5f8b18b37b5149118a8c23169b2486461cfb88b3e8f39e4926f6afef7f"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.4/haryx-v0.3.4-x86_64-apple-darwin.tar.gz"
+      sha256 "11f3d7d8e1fff7599bd91273d34a6bc82806777d3184046f04adccde44e015d8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.3/haryx-v0.3.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "28eccf15504ed303061d4162dde98c46009b57c41f4621ad719496defc8e709e"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.4/haryx-v0.3.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e6f64efad4bb006415a0e6c058919d2160c3bca01157f7def2d4fb151591ede9"
     end
     on_intel do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.3/haryx-v0.3.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7e8b2540206bcd0d5b9369181d72d3525e0c01c683a1eb4e2efd4c4114d6309c"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.4/haryx-v0.3.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "64ac440bc50b6c90c077d5dc2651aeb5bff1bcde231514468dced03feef8e3f8"
     end
   end
 
