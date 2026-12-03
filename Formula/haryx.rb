@@ -5,23 +5,23 @@ class Haryx < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.7/haryx-v0.3.7-aarch64-apple-darwin.tar.gz"
-      sha256 "900fdebfd7be37bbd9c1d54e0661a2188ccad7f2b7af3228ee5fb22d2bbe9d80"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.8/haryx-v0.3.8-aarch64-apple-darwin.tar.gz"
+      sha256 "2ac599c1b3aa6033771c9fdc74d6589bd5614ac5ccb0b3a797e46ccffe0a9faf"
     end
     on_intel do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.7/haryx-v0.3.7-x86_64-apple-darwin.tar.gz"
-      sha256 "42c612ed589aaafc34a18920ebaf7f25ef52df8abf40e22aed0eb0be0daa040a"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.8/haryx-v0.3.8-x86_64-apple-darwin.tar.gz"
+      sha256 "7443b0dd01c1d0d022e74ad87fe0a7892dfac934624fe1e04791c8fe96ba0846"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.7/haryx-v0.3.7-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "48faf73663ebb74f20615d121898fcf6e9d6f502f0196f15b6e2b63e479a9e06"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.8/haryx-v0.3.8-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3cb90f7ee803f71a5f084122137d0b112b01b7441cd5e1b0bfba58a169021262"
     end
     on_intel do
-      url "https://github.com/conghai20/haryx/releases/download/v0.3.7/haryx-v0.3.7-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b2551336e94913ed4a814e1d62c5fee0b2d413d97c39324f8bf0fa0004ce17e5"
+      url "https://github.com/conghai20/haryx/releases/download/v0.3.8/haryx-v0.3.8-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cc2daea1c3ab3c8d8145fe7876d584d00e797889beeeaa47205eee47c2ac830a"
     end
   end
 
