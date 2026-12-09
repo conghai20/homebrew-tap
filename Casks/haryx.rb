@@ -1,6 +1,6 @@
 cask "haryx" do
-  version "0.3.12"
-  sha256 "f99cd8613858e6ca94a205e87311476b3fb5597fdf476c36bb8e3b0b350bd622"
+  version "0.3.13"
+  sha256 "b192b03e29c15529f9850c8f3ae629a94775da813bcbcc595f7870895ed2a1e2"
 
   url "https://github.com/conghai20/haryx/releases/download/v#{version}/HaryX-#{version}.dmg"
   name "HaryX"
@@ -19,7 +19,7 @@ cask "haryx" do
   zap trash: "~/Library/Preferences/dev.haryx.app.plist"
 
   caveats <<~EOS
-    HaryX is not notarized yet, so macOS blocks its first launch. Allow it once with:
+    HaryX is not notarized, so macOS blocks its first launch. Allow it once with:
       xattr -dr com.apple.quarantine "#{appdir}/HaryX.app"
   EOS
 end
