@@ -1,6 +1,6 @@
 cask "haryx" do
-  version "0.3.16"
-  sha256 "dede500467d70d2f01ad76b6b32e6ad1db2590b3a66c88059c887152aea45438"
+  version "0.3.17"
+  sha256 "f1ebaaa9082d272307adfcdf58e05f4eeb0c1305408e7f015edd77af7d7e16c4"
 
   url "https://github.com/conghai20/haryx/releases/download/v#{version}/HaryX-#{version}.dmg"
   name "HaryX"
